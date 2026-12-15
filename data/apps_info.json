@@ -30,8 +30,8 @@
         "id": 1030300,
         "name": "Hollow Knight: Silksong",
         "initial_price": 59.99,
-        "final_price": 44.99,
-        "discount_percent": 25,
+        "final_price": 59.99,
+        "discount_percent": 0,
         "main_genre": "Action",
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238"
     },
